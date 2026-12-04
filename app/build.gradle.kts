@@ -11,8 +11,8 @@ android {
         applicationId = "com.vignesh.nanosaur2"
         minSdk = 29          // WebGPU in WebView needs Android 12+ anyway
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
     }
 
     buildTypes {

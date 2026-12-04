@@ -12,8 +12,10 @@ const params = new URLSearchParams(location.search);
 //   MODELS_URL: the original bf16 files, from the model repo
 //   BUILDS_URL: the int8 DiTs and the VAE decoder from tools/build_assets.py
 // ?models=./models/ loads both from local copies.
-const MODELS_URL = "https://huggingface.co/well9472/Nanosaur2-670M/resolve/6120c6a4e613d26f35b2d4f7c5943d6ed8ceba95/";
-const BUILDS_URL = "https://huggingface.co/sm079/nanosaur2-web/resolve/b0575eb21921d3c66bf5cc67be3e245fc5278f37/";
+// Android build: the original well9472 repo was taken down, so both point at a byte-identical
+// mirror that holds every file (see its SHA256SUMS).
+const MODELS_URL = "https://huggingface.co/WeReCooking/Nanosaur2-WebGPU/resolve/09cc3b369996cbad558e9afd123de89cf88bec03/";
+const BUILDS_URL = "https://huggingface.co/WeReCooking/Nanosaur2-WebGPU/resolve/09cc3b369996cbad558e9afd123de89cf88bec03/";
 const dir = (u) => {
   const url = new URL(u, location.href);
   if (!url.pathname.endsWith("/")) url.pathname += "/";
