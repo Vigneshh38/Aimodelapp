@@ -431,7 +431,7 @@ canvas {
 .error-card {
   position: absolute; left: 50%; top: 20px; transform: translateX(-50%); max-width: calc(100% - 40px);
   padding: 10px 14px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--bad) 50%, transparent);
-  background: var(--panel); color: var(--bad); font-size: 13px;
+  background: var(--panel); color: var(--bad); font-size: 13px; white-space: pre-line; overflow-wrap: anywhere;
 }
 
 /* all images of the session, covering the viewer */
