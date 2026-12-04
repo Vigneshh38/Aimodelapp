@@ -210,7 +210,7 @@ function friendlyError(e) {
   if (/HTTP 401/.test(m) && store.get("hfToken", "")) return "Hugging Face rejected your token. Fix or remove it in settings, then try again.";
   if (/device lost|out of memory|OOM|allocation/i.test(m)) return "Your graphics card ran out of memory. Try a smaller canvas or fewer LoRAs.";
   if (/HTTP 40[13]|HTTP 429|returned 40[13]|returned 429/.test(m)) return "Hugging Face refused the download from this connection. Add a free Hugging Face read token (Get one ↗), or switch to Wi-Fi, then try again.";
-  if (/HTTP|fetch|network|Failed to fetch/i.test(m)) return "The download was interrupted. Check your connection and try again.";
+  if (/HTTP|fetch|network|Failed to fetch/i.test(m)) return "The download was interrupted. Check your connection and try again.\n\nDetails: " + m.slice(0, 300);
   if (/quota|storage|space/i.test(m)) return "Not enough storage space in this browser.";
   return "Something went wrong: " + m;
 }
